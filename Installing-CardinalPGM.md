@@ -1,5 +1,6 @@
 ##1. Prerequisites##
-Before installing CardinalPGM, a Minecraft running a recent build of [SportBukkit](https://github.com/OvercastNetwork/SportBukkit) is required. You can either build SportBukkit yourself from source or download it [here](https://repo.oc.tc/content/repositories/snapshots/tc/oc/sportbukkit/1.7.10-R0.1-SNAPSHOT/). Just choose the most recent sportbukkit-1.7.10*.jar. 
+Before installing CardinalPGM, a Minecraft running a recent build of [SportBukkit](https://github.com/OvercastNetwork/SportBukkit) is required. You can either build SportBukkit yourself from source or download it [here](https://repo.oc.tc/content/repositories/snapshots/tc/oc/sportbukkit/1.7.10-R0.1-SNAPSHOT/). Just choose the most recent sportbukkit-1.7.10\*.jar. 
+
 **Note:** SportBukkit is required as CardinalPGM uses API features not found in Bukkit or Spigot.
 
 ##2. Getting Cardinal##
@@ -8,6 +9,7 @@ As of time of writing this, no public releases of CardinalPGM are available. How
 CardinalPGM is hosted on GitHub, so Cardinal can be cloned via git. To clone Cardinal via Git, Windows users can install [this](http://git-scm.com/download/win). Linux users can install Git from their standard repositories. To clone, in the terminal (GitBash on Windows) type `git clone https://github.com/twizmwazin/CardinalPGM.git`. The source will be located in a new folder called `CardinalPGM`.
 ###Building with Maven###
 CardinalPGM is a Maven project, so Maven 3.x is required to build CardinalPGM. Detailed information on installing Maven can be found [here](http://maven.apache.org/). Once Maven is installed, run `mvn clean install` in the project's root directory. CardinalPGM will be automatically built, the finished file will be found in `target/`, named `CardinalPGM-1.x-*.jar`. Do not use the version prefixed with `original`. Place the compiled jar in the `plugins/` folder of your SportBukkit server.
+
 **Note:** Installing Maven on Windows may be found difficult by many users. If you are a Windows user, an alternative compilation method would be to install Maven in a Linux VM.
 
 ##3. Getting Maps and Configuring a Default Rotation##
