@@ -10,7 +10,7 @@ If there is no download, than I have not released Cardinal yet, officially. As o
 
 ####**But I still want to try it!!**
 
-Not really a question I suppose, but I made a nifty guide [here] (https://github.com/twizmwazin/CardinalPGM/wiki/Installing-CardinalPGM) that may be useful if you want to try. Be warned though, CardianlPGM is unfinished, and there may be bugs. Sometimes, it might not even build.
+Not really a question I suppose, but I made a nifty guide [here] (https://github.com/twizmwazin/CardinalPGM/wiki/Installing-CardinalPGM) that may be useful if you want to try. Be warned though, CardinalPGM is unfinished, and there may be bugs. Sometimes, it might not even build.
 
 ####**I found a bug!! I found a bug!! Can you fix it for me?**
 
