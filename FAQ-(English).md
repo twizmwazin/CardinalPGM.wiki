@@ -1,8 +1,8 @@
-#CardianlPGM FAQ
+#CardinalPGM FAQ
 
 ####**What is CardinalPGM?**
 
-CardinalPGM is an effort by me and other contributors to make a better public PGM clone, together. In the past there have been numerous issues with plugins, often being abandoned by their developers or being for private use only. CardinalPGM is an effort to end that, an effort to have a plugin as good if not better that PGM itself.
+CardinalPGM is an effort by me and other contributors to # # # # # make a better public PGM clone, together. In the past there have been numerous issues with plugins, often being abandoned by their developers or being for private use only. CardinalPGM is an effort to end that, an effort to have a plugin as good if not better that PGM itself.
 
 ####**I don't see a download!? How am I supposed to use your plugin!?**
 
