@@ -1,5 +1,5 @@
 ##1. Prerequisites##
-Before installing CardinalPGM, a Minecraft server running a recent build of [SportBukkit](https://github.com/OvercastNetwork/SportBukkit) is required. You can either build SportBukkit yourself from source or download it [here](https://build.oc.tc/job/SportBukkit/). Your need the most recent sportbukkit-1.7.10-R0.1-SNAPSHOT.jar.
+Before installing CardinalPGM, a Minecraft server running a recent build of [SportBukkit](https://github.com/OvercastNetwork/SportBukkit) is required. You can either build SportBukkit yourself from source or download it [here](https://build.oc.tc/job/SportBukkit/). You need the most recent sportbukkit-1.7.10-R0.1-SNAPSHOT.jar.
 
 **Note:** SportBukkit is required as CardinalPGM uses API features not found in Bukkit or Spigot.
 
