@@ -1,6 +1,6 @@
 ### 1. Requisitos previos
 
-Antes de instalar CardinalPGM, es requerido tener Minecraft corriendo una construcción reciente de [SportBukkit](https://github.com/OvercastNetwork/SportBukkit). Tu también puedes construir SportBukkit por ti mismo desde el codigo o descargarlo [aquí] (https://build.oc.tc/job/SportBukkit/). Solo elige la versión más reciente de sportbukkit-1.7.10*.jar.
+Antes de instalar CardinalPGM, se requiere tener una versión reciente de [SportBukkit](https://github.com/OvercastNetwork/SportBukkit). Tu también puedes construir SportBukkit por ti mismo desde el codigo o descargarlo [aquí] (https://build.oc.tc/job/SportBukkit/). Solo elige la versión más reciente de sportbukkit-1.7.10*.jar.
 
 **Nota:** SportBukkit es requerido ya que CardinalPGM usa características de la API que no están en Bukkit o Spigot.
 
