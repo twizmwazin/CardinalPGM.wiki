@@ -10,7 +10,7 @@ Si no hay una descarga, es porque entonces no he publicado Cardinal oficialmente
 
 ####**¡¡Pero sigo queriendo probarlo!!**
 
-No es realmente una pregunta, pero he creado una guía ingeniosa [aquí] (https://github.com/twizmwazin/CardinalPGM/wiki/Installing-CardinalPGM) que podría ser útil si quieres intentarlo. Se advierte sin embargo, que CardinalPGM no está acabado, y que pueden haber bugs. A veces, no podría incluso compilarse.
+No es realmente una pregunta, pero he creado una guía ingeniosa [aquí] (https://github.com/twizmwazin/CardinalPGM/wiki/Instalando-CardinalPGM) que podría ser útil si quieres intentarlo. Se advierte sin embargo, que CardinalPGM no está acabado, y que pueden haber bugs. A veces, no podría incluso compilarse.
 
 ####**¡¡Encontré un bug!! ¡¡Encontré un bug!! ¿Puedes arreglarlo?**
 
