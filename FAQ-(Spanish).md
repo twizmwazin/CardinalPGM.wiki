@@ -14,7 +14,7 @@ No es realmente una pregunta, pero he creado una guía ingeniosa [aquí] (https:
 
 ####**¡¡Encontré un bug!! ¡¡Encontré un bug!! ¿Puedes arreglarlo?**
 
-La primera cosa que deberías hacer es asegurarte de que estás en la última versión del plugin. Si no lo estás, actualiza el plugin y asegúrate de que el error sigue ahí. Si lo está, haz un reporte del error en la [página de problemas] (https://github.com/twizmwazin/CardinalPGM/issues). Al hacer un reporte de un problema, intenta poner un titulo con sentido y que describa el problema, no solo "BUG." Cuanto mas descriptivo seas, mas te podremos ayudar. Por favor, incluye imágenes y/o vídeos cuando puedas. Si necesitas ayuda técnica, **no** postees ahí.
+La primera cosa que deberías hacer es asegurarte de que estás en la última versión del plugin. Si no lo estás, actualiza el plugin y asegúrate de que el error sigue ahí. En el caso de que continue, haz un reporte del error en la [página de problemas] (https://github.com/twizmwazin/CardinalPGM/issues). Al hacer un reporte de un problema, intenta poner un titulo con sentido y que describa el problema, no solo "BUG." Cuanto mas descriptivo seas, mas te podremos ayudar. Por favor, incluye imágenes y/o vídeos cuando puedas. Si necesitas ayuda técnica, **no** postees ahí.
 
 ####**Okey, sólo quiero una versión que funcione. ¿Cuándo llegará?**
 
