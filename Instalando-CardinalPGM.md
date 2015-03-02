@@ -9,12 +9,12 @@ Mientras estoy escribiendo esto, no hay descargas públicas de CardinalPGM. De t
 
 ###Consiguiendo el código###
 
-CardinalPGM está organizado en GitHub, por lo tanto, Cardinal puede ser clonado via git. Para clonar Cardinal via Git, los usuarios de Windows pueden instalar [esto](http://git-scm.com/). Los usuarios de Linux pueden instalar Git desde sus repositorios estándares. Para clonar, en el terminal (GitBash en Windows) escribe **git clone https://github.com/twizmwazin/CardinalPGM.git**. El codigo sera localizado en una nueva carpeta llamada CardinalPGM.
+CardinalPGM está organizado en GitHub, por lo tanto, Cardinal puede ser clonado via git. Para clonar Cardinal via Git, los usuarios de Windows pueden instalar [esto](http://git-scm.com/). Los usuarios de Linux pueden instalar Git desde sus repositorios estándares. Para clonar, en el terminal (GitBash en Windows) escribe `git clone https://github.com/twizmwazin/CardinalPGM.git`. El codigo sera localizado en una nueva carpeta llamada CardinalPGM.
 
 ###Construyendo con Maven###
 
-CardinalPGM es un proyecto Maven, por lo tanto, Maven 3.x tambien es requerido para compilar CardinalPGM. Si necesitas información detallada de la instalación de Maven la podes encontrar [aquí](http://maven.apache.org/). Una vez que Maven esté instalado, pon el comando **mvn clean install** en el directorio del proyecto.
-CardinalPGM será automáticamente compilado. El archivo final será encontrado en target/, llamado CardinalPGM-1.x-SNAPSHOT.jar. **No uses la versión con el prefijo original**. Pon el .jar compilado en la carpeta plugins/ de tu server SportBukkit 1.8.
+CardinalPGM es un proyecto Maven, por lo tanto, Maven 3.x tambien es requerido para compilar CardinalPGM. Si necesitas información detallada de la instalación de Maven la podes encontrar [aquí](http://maven.apache.org/). Una vez que Maven esté instalado, pon el comando `mvn clean install` en el directorio del proyecto.
+CardinalPGM será automáticamente compilado. El archivo final será encontrado en `target/`, llamado CardinalPGM-1.x-SNAPSHOT.jar. **No uses la versión con el prefijo original**. Pon el .jar compilado en la carpeta `plugins/` de tu server SportBukkit 1.8.
 
 **Nota:** Instalar Maven en Windows tal vez sea difícil por muchos usuarios. Si tú eres un usuario de Windows, un modo de compilación alternativa sería instalando Maven en un Linux VM.
 
