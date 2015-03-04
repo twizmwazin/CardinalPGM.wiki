@@ -10,9 +10,6 @@ As of time of writing this, no public releases of CardinalPGM are available. How
 ###Getting the Source###
 CardinalPGM is hosted on GitHub, so Cardinal can be cloned via git. To clone Cardinal via Git, Windows users can install [this](http://git-scm.com/). Linux users can install Git from their standard repositories. To clone, in the terminal (GitBash on Windows) type `git clone https://github.com/twizmwazin/CardinalPGM.git`. The source will be located in a new folder called `CardinalPGM`.
 
-Alternatively, you can download the project using the `clone with desktop` button underneath the git address on the main page. However, using this method you have to update the downloaded project every new version, while using git you can use `git pull https://github.com/twizmwazin/CardinalPGM.git` to update the project.
-
-
 ###Building with Maven###
 CardinalPGM is a Maven project, so Maven 3.x is required to build CardinalPGM. An internet connection is also required to download the dependencies. Detailed information on installing Maven can be found [here](http://maven.apache.org/). Once Maven is installed, run `mvn clean install` in the project's root directory. CardinalPGM will be automatically built, the finished file will be found in `target/`, named `CardinalPGM-1.x-*.jar`. Do not use the version prefixed with `original`. Place the compiled jar in the `plugins/` folder of your SportBukkit server.
 
