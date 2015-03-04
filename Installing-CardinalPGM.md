@@ -3,12 +3,18 @@ Before installing CardinalPGM, a Minecraft server running a recent build of [Spo
 
 **Note:** SportBukkit is required as CardinalPGM uses API features not found in Bukkit or Spigot.
 
+To build Cardinal, Maven, git(optional) and a working internet connection are required. An alternative to git is to just use the "clone on desktop" button available on the right hand side of the main project page, underneath the git clone address.
+
 ##2. Getting Cardinal##
 As of time of writing this, no public releases of CardinalPGM are available. However, building CardinalPGM from source for testing purposes is recommended.
 ###Getting the Source###
 CardinalPGM is hosted on GitHub, so Cardinal can be cloned via git. To clone Cardinal via Git, Windows users can install [this](http://git-scm.com/). Linux users can install Git from their standard repositories. To clone, in the terminal (GitBash on Windows) type `git clone https://github.com/twizmwazin/CardinalPGM.git`. The source will be located in a new folder called `CardinalPGM`.
+
+Alternatively, you can download the project using the `clone with desktop` button underneath the git address on the main page. However, using this method you have to update the downloaded project every new version, while using git you can use `git pull https://github.com/twizmwazin/CardinalPGM.git` to update the project.
+
+
 ###Building with Maven###
-CardinalPGM is a Maven project, so Maven 3.x is required to build CardinalPGM. Detailed information on installing Maven can be found [here](http://maven.apache.org/). Once Maven is installed, run `mvn clean install` in the project's root directory. CardinalPGM will be automatically built, the finished file will be found in `target/`, named `CardinalPGM-1.x-*.jar`. Do not use the version prefixed with `original`. Place the compiled jar in the `plugins/` folder of your SportBukkit server.
+CardinalPGM is a Maven project, so Maven 3.x is required to build CardinalPGM. An internet connection is also required to download the dependencies. Detailed information on installing Maven can be found [here](http://maven.apache.org/). Once Maven is installed, run `mvn clean install` in the project's root directory. CardinalPGM will be automatically built, the finished file will be found in `target/`, named `CardinalPGM-1.x-*.jar`. Do not use the version prefixed with `original`. Place the compiled jar in the `plugins/` folder of your SportBukkit server.
 
 **Note:** Installing Maven on Windows may be found difficult by many users. If you are a Windows user, an alternative compilation method would be to install Maven in a Linux VM.
 
