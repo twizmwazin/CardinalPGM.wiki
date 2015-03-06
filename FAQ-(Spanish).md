@@ -2,11 +2,11 @@
 
 ####**¿Qué es CardinalPGM?**
 
-CardinalPGM es un esfuerzo por mí y otros colaboradores para hacer un clon de PGM público y mejor, entre todos. En el pasado hubo numerosos problemas con plugins, a veces siendo abandonados por sus desarrolladores o siendo sólo para uso privado. CardinalPGM es un intento para acabar con eso, un esfuerzo para tener un plugin tan bueno y si no mejor que el PGM original en sí.
+CardinalPGM es un esfuerzo para mí y otros colaboradores para hacer un clon del PGM público y mejor, entre todos. En el pasado hubo numerosos problemas con plugins, a veces siendo abandonados por sus desarrolladores o siendo sólo para uso privado. CardinalPGM es un intento para acabar con eso, un esfuerzo para tener un plugin tan bueno y si no mejor que el PGM original en sí.
 
 ####**¿¡No veo una descarga!? ¿¡Cómo se supone que puedo usar el plugin!?**
 
-Si no hay una descarga, es porque entonces no he publicado Cardinal oficialmente. En este momento, estamos añadiendo muchas nuevas funciones, y solucionando muchos bugs. Antes de que publique el plugin, CardinalPGM necesita tener suficientes funciones, y tantos bugs arreglados como podamos. Yo prefiero posponer el lanzamiento para corregir errores antes que publicar un plugin con bugs.
+Si, no hay una descarga, es porque entonces no he publicado Cardinal oficialmente. En este momento, estamos añadiendo muchas nuevas funciones, y solucionando muchos bugs. Antes de que publique el plugin, CardinalPGM necesita tener suficientes funciones, y tantos bugs arreglados como podamos. Yo prefiero posponer el lanzamiento para corregir errores antes que publicar un plugin con bugs.
 
 ####**¡¡Pero sigo queriendo probarlo!!**
 
