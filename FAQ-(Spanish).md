@@ -6,7 +6,7 @@ CardinalPGM es un esfuerzo por mí y otros colaboradores para hacer un clon del 
 
 ####**¿¡No veo una descarga!? ¿¡Cómo se supone que puedo usar el plugin!?**
 
-Si no hay una descarga, es porque entonces no he publicado Cardinal oficialmente. En este momento, estamos añadiendo muchas nuevas funciones, y solucionando muchos bugs. Antes de que publique el plugin, CardinalPGM necesita tener suficientes funciones, y tantos bugs arreglados como podamos. Yo prefiero posponer el lanzamiento para corregir errores antes que publicar un plugin con bugs.
+Si no hay una descarga, es porque entonces no he publicado Cardinal oficialmente. En este momento, estamos añadiendo muchas nuevas funciones, y solucionando muchos bugs. Antes de que publique el plugin, CardinalPGM necesita tener suficientes funciones, y tantos bugs arreglados como podamos. Prefiero posponer el lanzamiento para corregir errores, antes que publicar un plugin con bugs.
 
 ####**¡¡Pero sigo queriendo probarlo!!**
 
