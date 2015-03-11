@@ -3,7 +3,7 @@ Before installing CardinalPGM, a Minecraft server running a recent build of [Spo
 
 **Note:** SportBukkit is required as CardinalPGM uses API features not found in Bukkit or Spigot.
 
-To build Cardinal, Maven, git and a working internet connection are required. Do not use the `clone on desktop` button, as it marks versions as `unknown`.
+To build Cardinal, Maven, git and a working internet connection are required. Do not use the `Clone in Desktop` button, as it marks versions as `unknown`.
 
 ##2. Getting Cardinal##
 As of time of writing this, no public releases of CardinalPGM are available. However, building CardinalPGM from source for testing purposes is recommended.
