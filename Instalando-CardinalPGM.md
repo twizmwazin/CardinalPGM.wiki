@@ -4,6 +4,8 @@ Antes de instalar CardinalPGM, se requiere tener una versión reciente de [Sport
 
 **Nota:** SportBukkit es requerido ya que CardinalPGM usa características de la API que no están en Bukkit o Spigot.
 
+Para compilar Cardinal, Maven, git y  una conexion a internet son requeridos. No uses el boton `Clone in Desktop`, porque sino dirá `unknown`(versión desconocida).
+
 ##2. Consiguiendo Cardinal##
 Mientras estoy escribiendo esto, no hay descargas públicas de CardinalPGM. De todas maneras, compilar Cardinal desde el código para propósitos de prueba es recomendado.
 
