@@ -21,3 +21,13 @@ All commands will be given in this format:
 | /setnext [map]     | Sets next map. Requires [Map] tag.                                                            | `/setnext Full Salvo` Sets map named `Full Salvo` |
 | /cancel            | Cancels all countdowns.                                                                       | `/cancel` Stops all countdowns                    |
 | /recycle           | Sets next map as current map.                                                                 | `/recycle` Sets next map as current map           |
+
+### Moderation Commands
+|         Command         |                                          Usage                                          |                                                      Example                                                     |
+|:-----------------------:|:---------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------:|
+| /mod [player]           | Makes `player` a moderator on the server. Fails if player is an operator on the server. | `/mod SungMatt` Makes `SungMatt` a moderator on the server.                                                      |
+| /demod [player]         | Removes moderation powers from `player`.                                                | `/demod CorruptMod` Removes moderator permissions from `CorruptMod`                                              |
+| /warn [player] [reason] | Warns a player.                                                                         | `/warn XxSpammerxX Don't spam the chat!` Warns `XxSpammerxX`.                                                    |
+| /kick [player] [reason] | Kicks a player from the server.                                                         | `/kick iBlockSpammer Team Griefing is not allowed!` Kicks `iBlockSpammer` and displays kick message accordingly. |
+| /ban [player] [reason]  | Bans a player from the server.                                                          | `/ban SungMatt This is a no-fly zone!` Bans `SungMatt` from the server                                           |
+
