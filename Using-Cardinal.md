@@ -29,9 +29,9 @@ All commands will be given in this format:
 | `/demod [player]`         | Removes moderation powers from `player`.                                                | `/demod CorruptMod` : Removes moderator permissions from `CorruptMod`                                              |
 | `/warn [player] [reason]` | Warns a player.                                                                         | `/warn XxSpammerxX Don't spam the chat!` : Warns `XxSpammerxX`.                                                    |
 | `/kick [player] [reason]` | Kicks a player from the server.                                                         | `/kick iBlockSpammer Team Griefing is not allowed!` : Kicks `iBlockSpammer` and displays kick message accordingly. |
-| `/ban [player] [reason]`  | Bans a player from the server.                                                          | `/ban IAmAPlane This is a no-fly zone!` : Bans `IAmAPlane` from the server                                           |
-| `timelimit <seconds>` | Sets time limit.
-| `timelimit 100` : Sets time limit to 100 seconds.
+| `/ban [player] [reason]`  | Bans a player from the server.                                                          | `/ban IAmAPlane This is a no-fly zone!` : Bans `IAmAPlane` from the server |
+| `/timelimit <seconds>` | Sets time limit. 
+| `/timelimit 100` : Sets time limit to 100 seconds.
 ### Player Commands
 
 |        Command       |                  Usage                  |                                                Example                                                |
