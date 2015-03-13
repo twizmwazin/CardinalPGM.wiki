@@ -11,23 +11,23 @@ All commands will be given in this format:
 
 |           Command           |                                                      Usage                                                      |                       Example                      |
 |:---------------------------:|:---------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------:|
-| /help <topic> <page number> | To find help on commands used by the server. <topic> : Specifies topic <page number>:Specifies help page number | `/help Cardinal 2`  Displays Page 2 of Cardinal Help |
+| /help <topic> <page number> | To find help on commands used by the server. <topic> : Specifies topic <page number>:Specifies help page number | `/help Cardinal 2` : Displays Page 2 of Cardinal Help |
 
 ### Basic setup commands
 |       Command      |                                             Usage                                             |                     Example                     |
 |:------------------:|:---------------------------------------------------------------------------------------------:|:-----------------------------------------------:|
-| /start <time>      | Starts current map in `<time>` seconds. Without `<time>` tag, starts in default time (30 seconds) | `/start 15` Starts match in 15 seconds            |
-| /cycle <-f> <time> | Cycles to next in `<time>` seconds. Without `<time>` tag, cycles in default time (30 seconds)     | `/cycle 15` Cycles match in 15 seconds            |
-| /setnext [map]     | Sets next map. Requires [Map] tag.                                                            | `/setnext Full Salvo` Sets map named `Full Salvo` |
-| /cancel            | Cancels all countdowns.                                                                       | `/cancel` Stops all countdowns                    |
-| /recycle           | Sets next map as current map.                                                                 | `/recycle` Sets next map as current map           |
+| /start <time>      | Starts current map in `<time>` seconds. Without `<time>` tag, starts in default time (30 seconds) | `/start 15` : Starts match in 15 seconds            |
+| /cycle <-f> <time> | Cycles to next in `<time>` seconds. Without `<time>` tag, cycles in default time (30 seconds)     | `/cycle 15` : Cycles match in 15 seconds            |
+| /setnext [map]     | Sets next map. Requires [Map] tag.                                                            | `/setnext Full Salvo` : Sets map named `Full Salvo` |
+| /cancel            | Cancels all countdowns.                                                                       | `/cancel` : Stops all countdowns                    |
+| /recycle           | Sets next map as current map.                                                                 | `/recycle` : Sets next map as current map           |
 
 ### Moderation Commands
 |         Command         |                                          Usage                                          |                                                      Example                                                     |
 |:-----------------------:|:---------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------:|
-| /mod [player]           | Makes `player` a moderator on the server. Fails if player is an operator on the server. | `/mod SungMatt` Makes `SungMatt` a moderator on the server.                                                      |
-| /demod [player]         | Removes moderation powers from `player`.                                                | `/demod CorruptMod` Removes moderator permissions from `CorruptMod`                                              |
-| /warn [player] [reason] | Warns a player.                                                                         | `/warn XxSpammerxX Don't spam the chat!` Warns `XxSpammerxX`.                                                    |
-| /kick [player] [reason] | Kicks a player from the server.                                                         | `/kick iBlockSpammer Team Griefing is not allowed!` Kicks `iBlockSpammer` and displays kick message accordingly. |
-| /ban [player] [reason]  | Bans a player from the server.                                                          | `/ban SungMatt This is a no-fly zone!` Bans `SungMatt` from the server                                           |
+| /mod [player]           | Makes `player` a moderator on the server. Fails if player is an operator on the server. | `/mod SungMatt` : Makes `SungMatt` a moderator on the server.                                                      |
+| /demod [player]         | Removes moderation powers from `player`.                                                | `/demod CorruptMod` : Removes moderator permissions from `CorruptMod`                                              |
+| /warn [player] [reason] | Warns a player.                                                                         | `/warn XxSpammerxX Don't spam the chat!` : Warns `XxSpammerxX`.                                                    |
+| /kick [player] [reason] | Kicks a player from the server.                                                         | `/kick iBlockSpammer Team Griefing is not allowed!` : Kicks `iBlockSpammer` and displays kick message accordingly. |
+| /ban [player] [reason]  | Bans a player from the server.                                                          | `/ban IAmAPlane This is a no-fly zone!` : Bans `IAmAPlane` from the server                                           |
 
