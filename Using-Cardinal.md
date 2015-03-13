@@ -4,7 +4,7 @@
 Be sure to have checked out the installation guide if you are still stuck!
 
 ## Basic Usage
-Load the `/maps/` folder with proper maps first! Proper maps should include a `region` folder, a `level.dat` file, and a `map.xml` file. `map.png` is optional, if you want the map image to be displayed as the icon in the Multiplayer server list of the client.
+Load the `maps/` folder with proper maps first! Proper maps should include a `region` folder, a `level.dat` file, and a `map.xml` file. `map.png` is optional, if you want the map image to be displayed as the icon in the Multiplayer server list of the client.
 
 ## Commands
 All commands will be given in this format:
