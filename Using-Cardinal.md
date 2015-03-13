@@ -43,5 +43,5 @@ All commands will be given in this format:
 | `/leave`             | Leaves current game                     | `/leave` : Makes you an observer.                                                                       |
 | `/t [message]`       | Tells team `message`.                   | `/t The Reds are coming!` : Tells your team "The Reds are coming!"                                      |
 | `/g [message]`       | Tells everyone `message`                | `/g Well played everyone!` : Tells all teams (Including observers) "Well played everyone!"              |
-| `/toggle [setting]   | Toggles settings.                       | `/toggle DeathMessages` : Toggles Death messages in chat for the player. Does not affect other players. |
+| `/toggle [setting]`   | Toggles settings.                       | `/toggle DeathMessages` : Toggles Death messages in chat for the player. Does not affect other players. |
 | `/settings`          | Displays settings available             |                                                                                                       | `/settings` : Displays available settings.
