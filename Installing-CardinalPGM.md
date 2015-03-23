@@ -6,7 +6,7 @@ Before installing CardinalPGM, a Minecraft server running a recent build of [Spo
 To build Cardinal, Maven, git and a working internet connection are required. Do not use the `Download ZIP` button, as it marks versions as `unknown`.
 
 ##2. Getting Cardinal##
-As of time of writing this, no public releases of CardinalPGM are available. However, building CardinalPGM from source for testing purposes is recommended.
+Cardinal can either be downloaded from the [public build server](http://ci.twizmwaz.in/job/Cardinal/lastSuccessfulBuild/) or build from source.
 ###Getting the Source###
 CardinalPGM is hosted on GitHub, so Cardinal can be cloned via git. To clone Cardinal via Git, Windows users can install [this](http://git-scm.com/). Linux users can install Git from their standard repositories. To clone, in the terminal (GitBash on Windows) type `git clone https://github.com/twizmwazin/CardinalPGM.git`. The source will be located in a new folder called `CardinalPGM`.
 
