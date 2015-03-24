@@ -7,7 +7,7 @@ Antes de instalar CardinalPGM, se requiere tener una versión reciente de [Sport
 Para compilar Cardinal, Maven, git y  una conexion a internet son requeridos. No uses el boton `Download ZIP`, porque sino dirá `unknown`(versión desconocida).
 
 ##2. Consiguiendo Cardinal##
-Mientras estoy escribiendo esto, no hay descargas públicas de CardinalPGM. De todas maneras, compilar Cardinal desde el código para propósitos de prueba es recomendado.
+Cardinal se puede descargar desde el [servidor de compilación público] (http://ci.twizmwaz.in/job/Cardinal/lastSuccessfulBuild/) o compilandolo desde el código. 
 
 ###Consiguiendo el código###
 
