@@ -41,6 +41,6 @@ Todos los comandos se deben escribir en el siguiente formato:
 | `/classes`           | Lista de las clases disponibles en ese mapa | `/classes` : Lista de las clases.                                                                             |
 | `/leave`             | Abandona el juego en curso                     | `/leave` : Hace que seas observador.                                                                       |
 | `/t [mensaje]`       | Le dice a tu equipo `mensaje`.                   | `/t Nos atacan por izquierda!` : Le dice a tu equipo "Nos atacan por izquierda!"                                      |
-| `/g [mensaje]`       | Le dice a todos `message`                | `/g Bien jugado!` : Le dice a todos los equipos (Incluyendo observadores) "Bien jugado!"              |
+| `/g [mensaje]`       | Le dice a todos `mensaje`                | `/g Bien jugado!` : Le dice a todos los equipos (Incluyendo observadores) "Bien jugado!"              |
 | `/toggle [ajuste]`   | Cambia de ajuste.                       | `/toggle DeathMessages` : Cambia los mensajes de muerte en el chat de los jugadores. Esto no afecta a los demas. |
 | `/settings`          | Muestra los ajustes disponibles             |                                                                                                       | `/settings` : Muestra los ajustes disponibles.
