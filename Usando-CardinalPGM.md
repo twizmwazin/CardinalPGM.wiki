@@ -28,7 +28,7 @@ Todos los comandos se deben escribir en el siguiente formato:
 | `/mod [jugador]`           | Hace al `jugador` moderador en el servidor. Falla si el jugador es operador en el servidor. | `/mod TiTo_418` : Hace a `TiTo_418` moderador en el servidor.                                                      |
 | `/demod [jugador]`         | Elimina el rango moderador a `jugador`.                                                | `/demod CorruptMod` : Elimina el rango moderador a `CorruptMod`                                              |
 | `/warn [jugador] [razon]` | Advierte a un jugador.                                                                         | `/warn XxSpammerxX No spammes el chat!` : Advierte a `XxSpammerxX`.                                                    |
-| `/kick [jugador] [razon]` | Hecha a un jugador del servidor.                                                         | `/kick iBlockGlicher Explotar bugs no esta permitido!` : Hecha a `iBlockSpammer` y le muestra el mensaje. |
+| `/kick [jugador] [razon]` | Hecha a un jugador del servidor.                                                         | `/kick iBlockGlicher Explotar bugs no esta permitido!` : Hecha a `iBlockGlicher` y le muestra el mensaje. |
 | `/ban [jugador] [razon]`  | Banea un jugador del servidor.                                                          | `/ban IAmAPlane No se puede volar aqui!` : Banea a `IAmAPlane` del servidor |
 | `/timelimit <segundos>` | Establece un tiempo limite. | `/timelimit 100` : Establece el tiempo limite a 100 segundos.
 ### Comandos de jugadores
