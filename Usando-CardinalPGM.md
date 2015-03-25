@@ -3,7 +3,7 @@
 ## Requisitos previos
 Asegúrese de haber comprobado la guía de instalación si todavía estas atascado!
 
-## Basic Usage
+## Uso basico
 Primero, carga la carpeta `maps/` con los mapas apropiados. Estos deben incluir una carpeta `region`, y los archivos `level.dat` y `map.xml`. La foto `map.png` es opcional, si queres que la imagen del mapa aparezca como icono en la lista de servidores.
 
 ## Comandos
