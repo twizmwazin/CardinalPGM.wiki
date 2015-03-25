@@ -37,7 +37,7 @@ Todos los comandos se deben escribir en el siguiente formato:
 |:--------------------:|:---------------------------------------:|:-----------------------------------------------------------------------------------------------------:|
 | `/join <equipo>`       | Se une al equipo llamado  `equipo`.             | `/join Cyan` : Se une al equipo llamado `Cyan`                                                                |
 | `/ready`             | Indica que el equipo esta preparado.                | `/ready` :  El equipo que puso el comando ahora esta preparado para empezar                                        |
-| `/class [NombredelaClase]` | Selecciona una clase                         | `/class Asesino` : Selecciona la clase llamada `Asesino`                                                            |
+| `/class [Clase]` | Selecciona una clase                         | `/class Asesino` : Selecciona la clase llamada `Asesino`                                                            |
 | `/classes`           | Lista de las clases disponibles en ese mapa | `/classes` : Lista de las clases.                                                                             |
 | `/leave`             | Abandona el juego en curso                     | `/leave` : Hace que seas observador.                                                                       |
 | `/t [mensaje]`       | Le dice a tu equipo `mensaje`.                   | `/t Nos atacan por izquierda!` : Le dice a tu equipo "Nos atacan por izquierda!"                                      |
