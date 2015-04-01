@@ -22,7 +22,7 @@ CardinalPGM será automáticamente compilado. El archivo final será encontrado 
 
 ##3. Consiguiendo Mapas y Configurando una Rotación Default##
 
-Cardinal no puede funcionar correctamente sin un `rotation.txt` y un repositorio de mapas, localizado en `maps/`. Un recurso útil para adquirir mapas puede ser encontrado [aquí](https://oc.tc/forums/topics/5394a1fd67d522c6ec004b15). El mapa también requerirá un archivo `map.xml`. Los archivos XML para todos los mapas de Overcast pueden ser encontrados en [maps.oc.tc](https://maps.oc.tc/) Una vez que el repositorio de mapas tenga al menos un mapa, crea un archivo llamado `rotation.txt` en el directorio raíz del server. En el archivo de rotación, agrega el nombre del mapa. Cada mapa en el archivo de rotación debería tener su propia línea.
+Cardinal no puede funcionar correctamente sin un `rotation.txt` y un repositorio de mapas, localizado en `maps/`. Un recurso útil para adquirir mapas puede ser encontrado [aquí](https://oc.tc/forums/topics/5394a1fd67d522c6ec004b15). El mapa también requerirá un archivo `map.xml`. Los archivos XML para todos los mapas de Overcast pueden ser encontrados en [maps.oc.tc](https://maps.oc.tc/).
 
 ##Videotutorial en español##
 Si después de leer este tutorial sigues sin entender algún paso, por favor, míra [**éste**](https://www.youtube.com/watch?v=zy_ybAN4shM&list=UUMIT1UPiGrre1zA9_vH-eVQ) tutorial en español.
