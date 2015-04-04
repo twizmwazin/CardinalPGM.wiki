@@ -26,3 +26,6 @@ Cardinal no puede funcionar correctamente sin un `rotation.txt` y un repositorio
 
 ##Videotutorial en español##
 Si después de leer este tutorial sigues sin entender algún paso, por favor, míra [**éste**](https://www.youtube.com/watch?v=zy_ybAN4shM&list=UUMIT1UPiGrre1zA9_vH-eVQ) tutorial en español.
+
+## Guía para establecer un servidor
+[Haz click aquí :)](https://oc.tc/forums/topics/551fc76267d5221579001c44)
