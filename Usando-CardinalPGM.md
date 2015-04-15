@@ -30,7 +30,8 @@ Todos los comandos se deben escribir en el siguiente formato:
 | `/warn [jugador] [razon]` | Advierte a un jugador.                                                                         | `/warn XxSpammerxX No spammes el chat!` : Advierte a `XxSpammerxX`.                                                    |
 | `/kick [jugador] [razon]` | Hecha a un jugador del servidor.                                                         | `/kick iBlockGlicher Explotar bugs no esta permitido!` : Hecha a `iBlockGlicher` y le muestra el mensaje. |
 | `/ban [jugador] [razon]`  | Banea un jugador del servidor.                                                          | `/ban IAmAPlane No se puede volar aqui!` : Banea a `IAmAPlane` del servidor |
-| `/timelimit <segundos>` | Establece un tiempo limite. | `/timelimit 100` : Establece el tiempo limite a 100 segundos.
+| `/timelimit <segundos>` | Establece un tiempo limite. | `/timelimit 100` : Establece el tiempo limite a 100 segundos. |
+| `/team [force, alias, shuffle] [player, old team] [force team, new team]` | Manda a un jugador a un equipo determinado, renombra a un equipo, mezcla a los usuarios | `/team alias blue BestTeam`: equipo renombrado, |
 ### Comandos de jugadores
 
 |        Comando       |                  Uso                  |                                                Ejemplo                                                |
