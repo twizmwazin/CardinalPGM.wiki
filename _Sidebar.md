@@ -6,7 +6,7 @@
 
 * [Install guide (English)] (https://github.com/twizmwazin/CardinalPGM/wiki/Installing-CardinalPGM)
 
-* [Guia de instalacion (Spanish)] (https://github.com/twizmwazin/CardinalPGM/wiki/Instalando-CardinalPGM)
+* [Guia de instalación (Spanish)] (https://github.com/twizmwazin/CardinalPGM/wiki/Instalando-CardinalPGM)
 
 * [Using CardinalPGM (English)] (https://github.com/twizmwazin/CardinalPGM/wiki/Using-Cardinal)
 
