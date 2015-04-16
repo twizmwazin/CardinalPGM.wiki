@@ -11,7 +11,7 @@ All commands will be given in this format:
 
 |           Command           |                                                      Usage                                                      |                       Example                      |
 |:---------------------------:|:---------------------------------------------------------------------------------------------------------------:|:--------------------------------------------------:|
-| `/help <topic> <page number>` | To find help on commands used by the server. <topic> : Specifies topic <page number>:Specifies help page number | `/help Cardinal 2` : Displays Page 2 of Cardinal Help |
+| `/help <topic> <page number>` | To find help on commands used by the server. `<topic>` : Specifies topic `<page number>`:Specifies help page number | `/help Cardinal 2` : Displays Page 2 of Cardinal Help |
 
 ### Basic setup commands
 |       Command      |                                             Usage                                             |                     Example                     |
