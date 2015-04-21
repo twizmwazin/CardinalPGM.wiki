@@ -16,7 +16,7 @@ CardinalPGM is a Maven project, so Maven 3.x is required to build CardinalPGM. A
 **Note:** Installing Maven on Windows may be found difficult by many users. If you are a Windows user, an alternative compilation method would be to install Maven in a Linux VM.
 
 ##3. Getting Maps and Configuring a Default Rotation##
-Cardinal cannot function correctly without a `rotation.txt` and a maps repository, located in `maps/`. A useful resource for acquiring maps can be found [here](https://oc.tc/forums/topics/5394a1fd67d522c6ec004b15). The map will also require a `map.xml` file. XML files for all of Overcast's maps can be found at [maps.oc.tc](https://maps.oc.tc/). Every time you add a new map, you should edit the `rotation.txt` file located in the root directory of your server and enter the name of your new map at the bottom of the list.
+Cardinal cannot function correctly without a `rotation.txt` and a maps repository, located in `maps/`. A useful resource for acquiring maps can be found [here](https://oc.tc/forums/topics/5394a1fd67d522c6ec004b15) and [here](https://github.com/CoWinkKeyDinkInc/OCN-Maps/). The map will also require a `map.xml` file. XML files for all of Overcast's maps can be found at [maps.oc.tc](https://maps.oc.tc/). Every time you add a new map, you should edit the `rotation.txt` file located in the root directory of your server and enter the name of your new map at the bottom of the list.
 
 # Guide to set up a server
 [Click me!](https://oc.tc/forums/topics/551fc76267d5221579001c44)
