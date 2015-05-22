@@ -15,3 +15,7 @@ Not really a question I suppose, but I made a nifty guide [here] (https://github
 ####**I found a bug!! I found a bug!! Can you fix it for me?**
 
 The first thing you should do is make sure you are on the very latest version of the plugin. If you aren't, update the plugin and then make sure the bug is still there. If it is, make an issue report on the [issues page] (https://github.com/twizmwazin/CardinalPGM/issues). When making an issue report, try to make your title make sense and state the issue, not just "BUG." The more descriptive you are the more we can help you. Please include pictures and/or videos when appropriate. If you need technical help, do **not** post there.
+
+####**Okay, so I just want a working release? When is it coming?**
+
+As soon as possible. We are working tirelessly, and the plan is to release it just after House of Cores ends, ready to start practicing for the next tournament.
