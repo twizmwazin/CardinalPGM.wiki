@@ -30,7 +30,8 @@ All commands will be given in this format:
 | `/warn [player] [reason]` | Warns a player.                                                                         | `/warn XxSpammerxX Don't spam the chat!` : Warns `XxSpammerxX`.                                                    |
 | `/kick [player] [reason]` | Kicks a player from the server.                                                         | `/kick iBlockSpammer Team Griefing is not allowed!` : Kicks `iBlockSpammer` and displays kick message accordingly. |
 | `/ban [player] [reason]`  | Bans a player from the server.                                                          | `/ban IAmAPlane This is a no-fly zone!` : Bans `IAmAPlane` from the server |
-| `/timelimit <add/set> <seconds>` | Adds/Sets time limit. | `/timelimit set 100` : Sets time limit to 100 seconds.
+| `/timelimit <add/set> <seconds>` | Adds/Sets time limit. | `/timelimit set 100` : Sets time limit to 100 seconds. |
+| `/a [message]` | Sends a message to other administrators and moderators. | `/a Do I kick or ban this teamgriefer?` : Tells all other administrators and moderators "Do I kick or ban this teamgriefer?" |
 ### Player Commands
 
 |        Command       |                  Usage                  |                                                Example                                                |
