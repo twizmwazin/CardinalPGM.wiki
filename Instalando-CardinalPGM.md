@@ -1,6 +1,6 @@
 ##1. Requisitos previos##
 
-Antes de instalar CardinalPGM, se requiere tener una versión reciente de [SportBukkit](https://github.com/OvercastNetwork/SportBukkit). Podes compilar SportBukkit por ti mismo desde el código o descargarlo [aquí] (https://repo.oc.tc/content/repositories/snapshots/tc/oc/sportbukkit/1.8-R0.1-SNAPSHOT/). Solo elige la versión más reciente de sportbukkit-1.8.jar.
+Antes de instalar CardinalPGM, se requiere tener una versión reciente de [SportBukkit](https://github.com/OvercastNetwork/SportBukkit). Podes compilar SportBukkit por ti mismo desde el código o descargarlo [aquí] (https://repo.oc.tc/content/repositories/snapshots/tc/oc/sportbukkit/1.8.7-R0.1-SNAPSHOT/). Solo elige la versión más reciente de sportbukkit-1.8.7.jar.
 
 **Nota:** SportBukkit es requerido ya que CardinalPGM usa características de la API que no están en Bukkit o Spigot.
 
