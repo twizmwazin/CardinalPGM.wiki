@@ -25,8 +25,6 @@ Todos los comandos se deben escribir en el siguiente formato:
 ### Comandos de moderación
 |         Comando         |                                          Uso                                          |                                                      Ejemplo                                                     |
 |:-----------------------:|:---------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------:|
-| `/mod [jugador]`           | Hace al `jugador` moderador en el servidor. Falla si el jugador es operador en el servidor. | `/mod TiTo_418` : Hace a `TiTo_418` moderador en el servidor.                                                      |
-| `/demod [jugador]`         | Elimina el rango moderador a `jugador`.                                                | `/demod CorruptMod` : Elimina el rango moderador a `CorruptMod`                                              |
 | `/warn [jugador] [razon]` | Advierte a un jugador.                                                                         | `/warn XxSpammerxX No spammes el chat!` : Advierte a `XxSpammerxX`.                                                    |
 | `/kick [jugador] [razon]` | Echa a un jugador del servidor.                                                         | `/kick iBlockGlicher Explotar bugs no esta permitido!` : Echa a `iBlockGlicher` y le muestra el mensaje. |
 | `/ban [jugador] [razon]`  | Banea un jugador del servidor.                                                          | `/ban IAmAPlane No se puede volar aqui!` : Banea a `IAmAPlane` del servidor |
