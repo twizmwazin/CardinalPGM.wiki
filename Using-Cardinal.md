@@ -17,26 +17,26 @@ All commands will be given in this format:
 |       Command      |                                             Usage                                             |                     Example                     |
 |:------------------:|:---------------------------------------------------------------------------------------------:|:-----------------------------------------------:|
 | `/start <time>`      | Starts current map in `<time>` seconds. Without `<time>` tag, starts in default time (30 seconds) | `/start 15` : Starts match in 15 seconds            |
-| `/cycle <-f> <time>` | Cycles to next in `<time>` seconds. Without `<time>` tag, cycles in default time (30 seconds)     | `/cycle 15` : Cycles match in 15 seconds            |
-| `/setnext [map]`     | Sets next map. Requires [Map] tag.                                                            | `/setnext Full Salvo` : Sets map named `Full Salvo` |
+| `/cycle [-f] [time] [map]` | Cycles to next in `<time>` seconds. Without `[time]` tag, cycles in default time (30 seconds). Without a `[map]` tag cycles to next map    | `/cycle 15 Sumo` : Cycles match to Sumo in 15 seconds            |
+| `/setnext <map>`     | Sets next map. Requires [Map] tag.                                                            | `/setnext Full Salvo` : Sets map named `Full Salvo` |
 | `/cancel`            | Cancels all countdowns.                                                                       | `/cancel` : Stops all countdowns                    |
-| `/recycle`           | Sets next map as current map.                                                                 | `/recycle` : Sets next map as current map           |
+| `/recycle [-f] [time]`           | Cycles to the same map in `<time>` seconds.                                                                 | `/recycle 10` : Cycles to the same map in 10 seconds           |
 
 ### Moderation Commands
 |         Command         |                                          Usage                                          |                                                      Example                                                     |
 |:-----------------------:|:---------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------------:|
-| `/warn [player] [reason]` | Warns a player.                                                                         | `/warn XxSpammerxX Don't spam the chat!` : Warns `XxSpammerxX`.                                                    |
-| `/kick [player] [reason]` | Kicks a player from the server.                                                         | `/kick iBlockSpammer Team Griefing is not allowed!` : Kicks `iBlockSpammer` and displays kick message accordingly. |
-| `/ban [player] [reason]`  | Bans a player from the server.                                                          | `/ban IAmAPlane This is a no-fly zone!` : Bans `IAmAPlane` from the server |
+| `/warn <player> [reason]` | Warns a player.                                                                         | `/warn XxSpammerxX Don't spam the chat!` : Warns `XxSpammerxX`.                                                    |
+| `/kick <player> [reason]` | Kicks a player from the server.                                                         | `/kick iBlockSpammer Team Griefing is not allowed!` : Kicks `iBlockSpammer` and displays kick message accordingly. |
+| `/ban <player> [reason]`  | Bans a player from the server.                                                          | `/ban IAmAPlane This is a no-fly zone!` : Bans `IAmAPlane` from the server |
 | `/timelimit <add/set> <seconds>` | Adds/Sets time limit. | `/timelimit set 100` : Sets time limit to 100 seconds. |
 | `/a [message]` | Sends a message to other administrators and moderators. | `/a Do I kick or ban this teamgriefer?` : Tells all other administrators and moderators "Do I kick or ban this teamgriefer?" |
 ### Player Commands
 
 |        Command       |                  Usage                  |                                                Example                                                |
 |:--------------------:|:---------------------------------------:|:-----------------------------------------------------------------------------------------------------:|
-| `/join <team>`       | Joins a team named  `team`.             | `/join Cyan` : Joins team named `Cyan`                                                                |
+| `/join [team]`       | Joins a team named  `team`.             | `/join Cyan` : Joins team named `Cyan`                                                                |
 | `/ready`             | Indicates team is ready.                | `/ready` :  Player that initiated command's team is now ready.                                        |
-| `/class [className]` | Selects a class                         | `/class Sapper` : Joins class named `Sapper`                                                            |
+| `/class <className>` | Selects a class                         | `/class Sapper` : Joins class named `Sapper`                                                            |
 | `/classes`           | Lists all classes available on that map | `/classes` : Lists classes.                                                                             |
 | `/leave`             | Leaves current game                     | `/leave` : Makes you an observer.                                                                       |
 | `/t [message]`       | Tells team `message`.                   | `/t The Reds are coming!` : Tells your team "The Reds are coming!"                                      |
