@@ -24,4 +24,4 @@ Example of using all five together:
 
 # Permissions
 
-Say:   <permission>cardinal.say</permission>
+Allway the permissions is   <permission> <permission> </permission>
