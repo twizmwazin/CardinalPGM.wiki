@@ -23,5 +23,3 @@ Example of using all five together:
 
 
 # Permissions
-
-Allway the permissions is   <permission> <permission> </permission>
