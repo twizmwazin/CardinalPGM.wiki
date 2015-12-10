@@ -17,3 +17,5 @@
 * [Guia de instalación (Spanish)] (https://github.com/twizmwazin/CardinalPGM/wiki/Instalando-CardinalPGM)
 
 * [Usando CardinalPGM (Spanish)] (https://github.com/twizmwazin/CardinalPGM/wiki/Usando-CardinalPGM)
+
+* [Rangos (Spanish)] (https://github.com/twizmwazin/CardinalPGM/wiki/Rangos)
