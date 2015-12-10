@@ -14,3 +14,4 @@ This is where documentation will be kept for how to use and develop CardinalPGM.
 * [CardinalPGM FAQ](https://github.com/twizmwazin/CardinalPGM/wiki/FAQ-(Spanish))
 * [Instalando CardinalPGM](https://github.com/twizmwazin/CardinalPGM/wiki/Instalando-CardinalPGM)
 * [Usando CardinalPGM en un servidor](https://github.com/twizmwazin/CardinalPGM/wiki/Usando-CardinalPGM)
+* [Rangos](https://github.com/twizmwazin/CardinalPGM/wiki/Rangos)                         
