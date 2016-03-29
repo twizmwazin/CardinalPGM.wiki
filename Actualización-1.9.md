@@ -22,3 +22,4 @@
  7. Borra tu config.yml en /plugins/Cardinal
  8. Enciende el servidor, se generará un nuevo archivo de configuración
  9. Copia los valores antiguos al nuevo archivo y ejecuta `/cardinal -r` (Ejecuta `/recycle` para aplicar todos los cambios)
+hola estoy editando esto jaja salu2
