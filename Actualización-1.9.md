@@ -16,7 +16,7 @@
  1. Apaga el servidor.
  2. Descarga la última versión de Cardinal [aquí](http://ci.twizmwaz.in/job/Cardinal/lastSuccessfulBuild/).
  3. Reemplaza el viejo jar de Cardinal con el que acabas de descargar.
- 4. Descarga la última versión de Sportbukkit [aquí](https://repo.oc.tc/content/repositories/snapshots/tc/oc/sportbukkit/1.9-R0.1-SNAPSHOT/).
+ 4. Descarga la última versión de Sportbukkit [aquí](https://repo.oc.tc/content/repositories/snapshots/tc/oc/sportbukkit/1.9.2-R0.1-SNAPSHOT/).
  5. Reemplaza el viejo jar de Sportbukkit con el que acabas de descargar, y renombralo a lo que sea que uses.
  6. Si tienes algún valor importante en tu config.yml que desees mantener (Por ejemplo, el server-message), guárdalo en otro lugar.
  7. Borra tu config.yml en /plugins/Cardinal.
