@@ -9,6 +9,7 @@ This is where documentation will be kept for how to use and develop CardinalPGM.
 * [Using CardinalPGM in a server](https://github.com/twizmwazin/CardinalPGM/wiki/Using-Cardinal)
 * [Ranks and Permissions](https://github.com/twizmwazin/CardinalPGM/wiki/Ranks-and-Permissions)
 * [1.9 Update](https://github.com/twizmwazin/CardinalPGM/wiki/1.9-Update)
+
 ## Spanish
 
 * [CardinalPGM FAQ](https://github.com/twizmwazin/CardinalPGM/wiki/FAQ-(Spanish))
