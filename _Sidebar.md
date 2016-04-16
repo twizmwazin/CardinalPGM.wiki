@@ -10,6 +10,8 @@
 
 * [Ranks and Permissions (English)] (https://github.com/twizmwazin/CardinalPGM/wiki/Ranks-and-Permissions)
 
+* [1.9 Update] (https://github.com/twizmwazin/CardinalPGM/wiki/1.9-Update)
+
 ##Spanish
 
 * [FAQ (Spanish)] (https://github.com/twizmwazin/CardinalPGM/wiki/FAQ-(Spanish))
@@ -19,3 +21,5 @@
 * [Usando CardinalPGM (Spanish)] (https://github.com/twizmwazin/CardinalPGM/wiki/Usando-CardinalPGM)
 
 * [Rangos (Spanish)] (https://github.com/twizmwazin/CardinalPGM/wiki/Rangos)
+
+* [Actualización 1.9] (https://github.com/twizmwazin/CardinalPGM/wiki/Actualizaci%C3%B3n-1.9)
