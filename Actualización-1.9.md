@@ -21,6 +21,8 @@
 
 **Nota**: Si quieres saber más acerca de estos cambios, por favor visita la [lista de commits](https://github.com/twizmwazin/CardinalPGM/commits/master)
 
+**Nota**: Martin en los foros de overcast network ha hecho un sumario de todos los cambios en PGM(el plugin de Overcast Network) para la 1.9, que CardinalPGM también ha añadido [http://oc.tc/1.9](http://oc.tc/1.9) (En inglés)
+
 ##Como actualizar
 
  1. Apaga el servidor.
