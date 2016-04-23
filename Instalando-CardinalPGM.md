@@ -24,8 +24,5 @@ CardinalPGM será automáticamente compilado. El archivo final será encontrado 
 
 Cardinal no puede funcionar correctamente sin un `rotation.txt` y un repositorio de mapas, localizado en `maps/`. Un recurso útil para adquirir mapas puede ser encontrado [aquí](https://oc.tc/forums/topics/5394a1fd67d522c6ec004b15) y [aqui](https://github.com/CoWinkKeyDinkInc/CardinalPGM-Maps). El mapa también requerirá un archivo `map.xml`. Los archivos XML para todos los mapas de Overcast pueden ser encontrados en [maps.oc.tc](https://maps.oc.tc/).
 
-##Videotutorial en español##
-Si después de leer este tutorial sigues sin entender algún paso, por favor, míra [**éste**](https://www.youtube.com/watch?v=zy_ybAN4shM&list=UUMIT1UPiGrre1zA9_vH-eVQ) tutorial en español.
-
 ## Guía para establecer un servidor
-[Haz click aquí :)](https://oc.tc/forums/topics/551fc76267d5221579001c44)
+[Haz click aquí.](https://oc.tc/forums/topics/551fc76267d5221579001c44)
