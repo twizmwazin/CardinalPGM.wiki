@@ -1,4 +1,6 @@
-#Actualización 1.9.4
+#Actualización 1.9/1.10
+
+**Nota**: Utiliza SportBukkit 1.10, es compatible con 1.9
 
 ##Que hay nuevo?
 
@@ -27,9 +29,9 @@
 ##Como actualizar
 
  1. Apaga el servidor.
- 2. Descarga la última versión de Cardinal [aquí](http://ci.twizmwaz.in/job/Cardinal/lastSuccessfulBuild/).
+ 2. Descarga la última versión de Cardinal [aquí](http://ci.twizmwaz.in/job/Cardinal/lastSuccessfulBuild/artifact/target/CardinalPGM-1.0-SNAPSHOT.jar).
  3. Reemplaza el viejo jar de Cardinal con el que acabas de descargar.
- 4. Descarga la última versión de Sportbukkit 1.9.4 [aquí](https://repo.oc.tc/content/repositories/snapshots/tc/oc/sportbukkit/1.9.4-R0.1-SNAPSHOT/) (baja al final de la pagina y descarga el ultimo .jar).
+ 4. Descarga la última versión de Sportbukkit 1.10 [aquí](https://build.oc.tc/job/SportBukkit/lastSuccessfulBuild/artifact/build/CraftBukkit/target/sportbukkit-1.10-R0.1-SNAPSHOT.jar) (baja al final de la pagina y descarga el ultimo .jar).
  5. Reemplaza el viejo jar de Sportbukkit con el que acabas de descargar, y renombralo a lo que sea que uses.
  6. En tu `bukkit.yml`, debajo de `settings:` agrega una nueva linea con `legacy-knockback: true` (Esto cambiara el knockback del server para que sea como en la 1.8)
  7. Debajo de `legacy-knockback: true`, agrega una nueva linea con `water-pushes-tnt: false` si no lo tienes todavía. [Ejemplo](http://pastebin.com/JT05tT00) (lineas 16 y 17)
