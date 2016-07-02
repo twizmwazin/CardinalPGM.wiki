@@ -25,7 +25,8 @@ Example of using all five together:
 # Permissions
 
 This is the list of all permissions that CardinalPGM has:
-[Raw list](https://gist.github.com/Eudaldca/b8567ccb3bc91605da868695f06e3151)
+
+([Raw list](https://gist.github.com/Eudaldca/b8567ccb3bc91605da868695f06e3151))
 
 |Permisson node|Notes|
 |---|---|
