@@ -6,7 +6,7 @@ CardinalPGM is an effort by many contributors to make a better public PGM clone,
 
 ####**Where is the download for CardinalPGM?
 
-[Right here]. Please update regularly for the latest features and bug fixes.
+[Right here](http://ci.twizmwaz.in/job/Cardinal/lastSuccessfulBuild/). Please update regularly for the latest features and bug fixes.
 
 ####**I found a bug!! I found a bug!! Can you fix it for me?**
 
