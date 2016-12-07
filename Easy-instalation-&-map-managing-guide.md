@@ -18,8 +18,8 @@ So repositories, are defined in your config file, let's use this example:
 ```
 repos:
 - maps
-- https://github.com/Pablete1234/PPTM
-- https://user:password@someServer.com/Some/Path/HiddenRepo
+- git:https://github.com/Pablete1234/PPTM
+- git:https://user:password@someServer.com/Some/Path/HiddenRepo
 ```
 This server would load 4 repositories ([`/repos example with 3 repos`](https://i.imgur.com/sUYHtuP.png)):
  1. DefaultRepository, provides fallback/default map.
