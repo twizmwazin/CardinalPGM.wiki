@@ -4,7 +4,7 @@
 
 * [FAQ (English)] (https://github.com/twizmwazin/CardinalPGM/wiki/FAQ-(English))
 
-* [Install & Map managing] (https://github.com/twizmwazin/CardinalPGM/wiki/Easy-instalation-&-map-managing-guide)
+* [Install & Map managing] (https://github.com/twizmwazin/CardinalPGM/wiki/Easy-Installation-&-Map-Management-Guide)
 
 * [Using CardinalPGM] (https://github.com/twizmwazin/CardinalPGM/wiki/Using-Cardinal)
 
