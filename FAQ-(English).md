@@ -4,7 +4,7 @@
 
 CardinalPGM is an effort by many contributors to make a better public PGM clone, together. In the past there have been numerous issues with plugins, often being abandoned by their developers or being for private use only. CardinalPGM is an effort to end that, an effort to have a plugin as good if not better that PGM itself.
 
-#### **Where is the download for CardinalPGM?
+#### **Where is the download for CardinalPGM?**
 
 [Right here](http://ci.twizmwaz.in/job/Cardinal/lastSuccessfulBuild/). Please update regularly for the latest features and bug fixes.
 
